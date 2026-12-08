@@ -21,7 +21,7 @@ between **3 Sep 2025 and 10 Mar 2026**. One row = the first time a listing (ad) 
 | `neighbourhood`, `district` | string | Portal neighbourhood (139) and district (21) names. |
 | `lat`, `lon` | float | Coordinates published by the portal (may be approximate when the advertiser hides the exact address). |
 | `ad_highlight` | string | Paid promotion tier of the ad (`Destacado`, `Top`, `Top+`); missing = no paid highlight. **Not used as a model feature** (it describes the ad, not the home). |
-| `description` | string | Free-text description written by the advertiser, with e-mails, URLs, phone numbers and social-media handles removed. |
+| `description` | string | Free-text description written by the advertiser, with e-mails, standard URLs, phone numbers and social-media handles removed. It is the public ad text, so it can still name the agency, its website written with spaces, or the agent to contact, as the advertiser published them. |
 | `year_built_nearest` | float | Construction year of the nearest cadastral building unit (Spanish Cadastre open data). |
 | `year_built_100m` | float | Median construction year of cadastral building units within 100 m. |
 

@@ -3,11 +3,11 @@
 
 *AI for Finance · Final Capstone Project (Type A: Free Application) · IE Business School, Master in Finance*
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/fmc-ie/madrid-deal-sourcing/blob/main/madrid_deal_sourcing.ipynb)
+**▶ Try it now, no login, no install:** the [Madrid Deal Finder](https://fmc-ie.github.io/madrid-deal-sourcing/) shows every home listed for sale in Madrid in March 2026, valued by the model. Pick a budget and a target return, open a deal to see what it pays and what to offer, or simulate buying one home a month with a mortgage.
 
-**One click, one notebook:** open the badge above and choose `Runtime → Run all`. The notebook downloads its data from this repository, installs the only package Colab lacks (Optuna) and reproduces every number, table and figure of the manuscript in about 10–15 minutes on the free CPU runtime.
+**See the analysis without running anything:** open [`madrid_deal_sourcing.ipynb`](madrid_deal_sourcing.ipynb); GitHub shows every chart and table already computed.
 
-**Try the product on your phone:** the [Madrid Deal Finder](https://fmc-ie.github.io/madrid-deal-sourcing/) maps every home listed for sale in March 2026, re-priced live with your own budget, renovation cost and target return.
+**Re-run everything:** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/fmc-ie/madrid-deal-sourcing/blob/main/madrid_deal_sourcing.ipynb) then `Runtime → Run all`. The notebook downloads its data from this repository, installs the only package Colab lacks (Optuna) and rebuilds every number, table and figure in about 20 minutes on the free CPU runtime.
 
 ---
 
@@ -56,11 +56,12 @@ Screening turns a loss from random selection into a double-digit net return, and
 | Local | `pip install -r requirements.txt`, then `jupyter lab madrid_deal_sourcing.ipynb` and run all cells. The notebook finds `data/` locally. |
 | Quick check | Set the environment variable `CAPSTONE_FAST=1` (skips Optuna and the random forest, ~4 min). Numbers then differ slightly from the manuscript. |
 
-* All randomness is seeded (`SEED = 42`) and LightGBM runs in deterministic mode.
+* All randomness is seeded (`SEED = 42`) and LightGBM runs in deterministic mode, so a re-run on the same platform gives identical numbers.
+* On another platform the numbers move slightly: LightGBM's floating-point arithmetic differs, so Optuna picks other hyper-parameters. A Colab run (Linux, Python 3.13) gave a sale MdAPE of 9.8% (10.0% here) and a realised flip return of 15.6% for the model's picks (16.2% here); every conclusion holds (manuscript, Annex A).
 * The data file is verified by its SHA-256 (`ff85c6962501f67e…`).
 * Every headline number is exported to `outputs/results.json` and `outputs/results.md`, every figure to `outputs/figures/` and every table to `outputs/tables/`.
 * Library versions are printed by the first cell and stored in `results.json`.
-* The committed outputs were produced in 8.2 minutes on 2 CPU threads with Colab's library versions.
+* The committed outputs were produced in 14.5 minutes on a laptop (2 CPU threads) with the library versions in `requirements.txt`; Colab's free runtime takes about 20 minutes.
 
 ## Repository structure
 
