@@ -1,7 +1,7 @@
 # Madrid Deal-Sourcing Engine
 ### Finding mispriced homes in real time with machine learning
 
-*AI for Finance — Final Capstone Project (Type A: Free Application) · IE Business School, Master in Finance*
+*AI for Finance · Final Capstone Project (Type A: Free Application) · IE Business School, Master in Finance*
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/fmc-ie/madrid-deal-sourcing/blob/main/madrid_deal_sourcing.ipynb)
 

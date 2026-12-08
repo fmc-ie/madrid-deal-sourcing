@@ -1,4 +1,4 @@
-# Data dictionary — `madrid_listings.parquet`
+# Data dictionary: `madrid_listings.parquet`
 
 81,776 residential listings (40,552 for sale, 41,224 for rent) first published in the **city of Madrid**
 between **3 Sep 2025 and 10 Mar 2026**. One row = the first time a listing (ad) was observed.
