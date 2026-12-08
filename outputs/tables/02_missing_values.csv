@@ -1,0 +1,13 @@
+,rent,sale,handling
+floor,0.07,0.058,parsed to a number; NaN kept (trees learn a default direction)
+exterior,0.07,0.05,NaN kept (LightGBM) / median+indicator (OLS)
+has_lift,0.012,0.033,NaN kept (LightGBM) / median+indicator (OLS)
+condition,0.0,0.006,'NA' category
+has_parking,0.788,0.748,missing = no parking (API omits the field when absent)
+has_pool,0.059,0.055,NaN kept
+has_terrace,0.089,0.06,NaN kept
+has_ac,0.034,0.009,NaN kept
+has_storage,0.079,0.055,NaN kept
+has_garden,0.083,0.073,NaN kept
+description,0.015,0.009,empty text
+year_built_100m,0.078,0.095,fallback to nearest cadastral building

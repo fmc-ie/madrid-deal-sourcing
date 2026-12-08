@@ -1,0 +1,11 @@
+rule,dropped
+missing price/size/coordinates,0
+"size outside 15-1,000 m²",412
+implausible rooms/bathrooms,15
+country house (not urban stock),26
+"sale €/m² outside 800-25,000",55
+sale price outside €30k-15M,3
+rent €/m² outside 4-80 per month,44
+rent outside €250-30k per month,0
+"'we buy homes' advert, not a listing",4
+kept,81217

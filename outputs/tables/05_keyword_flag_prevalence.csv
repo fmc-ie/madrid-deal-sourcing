@@ -1,0 +1,15 @@
+,rent · Dec 2025–Mar 2026,rent · Sep–Nov 2025,sale · Dec 2025–Mar 2026,sale · Sep–Nov 2025
+kw_renovated,0.3847,0.3791,0.3429,0.3362
+kw_to_renovate,0.0004,0.0005,0.0822,0.0777
+kw_bare_ownership,0.0006,0.0003,0.0058,0.0069
+kw_occupied,0.0011,0.0007,0.0236,0.021
+kw_auction,0.0004,0.0004,0.0198,0.0149
+kw_partial_ownership,0.0006,0.0003,0.001,0.0013
+kw_protected,0.0008,0.0015,0.0049,0.0053
+kw_non_residential,0.0015,0.0019,0.0098,0.0071
+kw_tenanted,0.1347,0.1212,0.0601,0.0433
+kw_seasonal,0.192,0.1813,0.0264,0.0199
+kw_views_penthouse,0.2354,0.2257,0.2595,0.241
+kw_bright,0.5154,0.5009,0.5512,0.5263
+kw_concierge,0.2303,0.223,0.1801,0.1546
+kw_furnished,0.7691,0.7538,0.3935,0.3571

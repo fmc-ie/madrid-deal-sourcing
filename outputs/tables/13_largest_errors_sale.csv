@@ -1,0 +1,11 @@
+month,district,property_type,condition,size_m2,price,pred::LightGBM + text,ape,description (first 140 chars)
+2026-03,Barrio de Salamanca,flat,renew,189.0,295000.0,2557059.078970202,7.667996877865091,
+2026-01,Centro,flat,good,170.0,140000.0,863418.2065099151,5.1672729036422504,"Cesión de crédito no se puede visitar ni hipotecar Vivienda exterior de gran tamaño situada en una finca clásica del centro de Madrid, en la"
+2026-02,Ciudad Lineal,flat,good,118.0,110000.0,509124.76182726293,3.6284069257023903,"Oportunidad para inversores Ideal para compradores que buscan una operación con descuento significativo, en una zona con alta demanda y liqu"
+2026-03,Usera,chalet,good,114.0,98000.0,450291.16261708876,3.5948077818070283,-INMOBILIAIRIA PLAZA DEL RELOJ VENDE CHALET ADOSADO EN EL MEMBRILLO- Presentamos un encantador chalet adosado en la tranquila localidad de E
+2026-02,Chamartín,chalet,good,225.0,450000.0,2011523.73596948,3.470052746598844,"MERCASAS INMOBILIARIA ofrece en venta esta magnifica casa ubicada en la Urbanizacion Felipe II, 228m2 construidos, divididos en 4 plantas; p"
+2026-01,Moncloa,flat,good,249.0,250000.0,1029043.2654350186,3.1161730617400742,Se ofrece cesión de crédito hipotecario garantizado por una vivienda situada en Calle San Martín de Porres Madrid. la vivienda no puede ser 
+2026-03,Centro,chalet,good,252.0,225000.0,813740.4907778935,2.6166244034573043,"Se vende casa Multifamiliar con excelente ubicación en Castalla, cerca de farmacias, comercios, parque, Mercado, restaurantes, centro de Sal"
+2025-12,Usera,flat,good,62.0,68000.0,240639.52408405874,2.5388165306479227,� Piso para INVERSIÓN a 40 min de Madrid — 65.000 € Publicado en Madrid para inversores que buscan rentabilidad real fuera del centro 62 m² 
+2026-02,Centro,chalet,good,95.0,144900.0,503779.99131056515,2.4767425211219125,
+2026-02,Centro,flat,good,47.0,90913.0,292662.2455541008,2.219146277805163,DP2020 vende piso muy bien distribuido y con distintas dependencias. Esta propiedad se encuentra alquilada. No se puede visitar. No apta par

@@ -1,0 +1,12 @@
+Question,Real-estate metric,Trading analogue,Bar,Result,Verdict
+Value homes better than the rule of thumb,Out-of-time sale MdAPE,Forecast accuracy vs benchmark,Beat naive and OLS in every test month,"10.0% vs 14.2% (naive) and 11.9% (OLS); median error €45,453; Diebold–Mariano p < 0.001",met
+Know the downside,"Coverage of the 80 % interval, sale / rent",VaR backtest (Kupiec),80 %,79.5% / 79.8%; pooled Kupiec p = 0.10 / 0.42; 4 of 8 single months reject at 5 %,partly met
+'Cheap per the model' = cheap per the market,"IC of mispricing vs later price revision, sale / rent",Information coefficient,"Negative, 95 % CI excludes 0","-0.149 [-0.197, -0.096] / -0.214 [-0.260, -0.163]",met
+Screening adds value after all costs,Realised net ROI of the top 20 flips a month vs random,Excess return net of transaction costs,"Above random in every month, cost variant and appraisal method",+16.2% vs -14.8%,met
+Clear the investor's hurdle,Mean and median realised flip ROI; share of deals ≥ 15 %,Return vs hurdle rate,Mean ≥ 15 % over 9 months,"mean 16.2% (22% a year), median 12.6%; 46% of deals clear 15 %",partly met
+Promise what it delivers,Promised (ex-ante) minus realised ROI,Bias of expected returns,–,LightGBM +1.4 pp · OLS +9.0 pp · naive +21.3 pp,reported
+How bad can a deal get?,"Hit rate, 5 % tail and worst monthly cohort",Drawdown,–,85% of deals profitable; 5 % tail -7.0%; worst cohort +5.8% (2026-03),reported
+Return per unit of risk,Mean excess ROI / dispersion across deals (2 % risk-free),Sharpe ratio (cross-sectional),–,LightGBM 0.88 · OLS 1.11 · naive 0.84,reported
+How much money can it put to work?,Capital per month; ROI as deals per month grow,Turnover and capacity,–,"20 deals = €12.8m a month; ROI 29% at 5 deals, 21% at 10, 16% at 20, 10% at 40",reported
+Does ML beat OLS where the money is made?,"Realised flip ROI, LightGBM vs OLS",Strategy comparison,–,16.2% vs 18.3%; 95 % intervals overlap,not identified
+Buy-to-let adds value,Realised net yield of the top 20 vs random,Excess yield,Above random,6.51% vs 3.25%,met

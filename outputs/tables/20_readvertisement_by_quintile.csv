@@ -1,0 +1,31 @@
+q,readvertised,operation,signal
+Q1 cheapest,0.06114346214928534,sale,Naive comps
+Q2,0.0606140815246162,sale,Naive comps
+Q3,0.06751389992057188,sale,Naive comps
+Q4,0.06908417151932239,sale,Naive comps
+Q5 most expensive,0.0698782424563261,sale,Naive comps
+Q1 cheapest,0.059290629962943354,sale,Hedonic OLS
+Q2,0.06008470089994706,sale,Hedonic OLS
+Q3,0.0712205454064072,sale,Hedonic OLS
+Q4,0.07278983589200635,sale,Hedonic OLS
+Q5 most expensive,0.0648491265219693,sale,Hedonic OLS
+Q1 cheapest,0.05240868184224457,sale,LightGBM + text
+Q2,0.06723133933298041,sale,LightGBM + text
+Q3,0.06804342070426264,sale,LightGBM + text
+Q4,0.0749073583906829,sale,LightGBM + text
+Q5 most expensive,0.065643197458973,sale,LightGBM + text
+Q1 cheapest,0.04500799634452821,rent,Naive comps
+Q2,0.05140507196710076,rent,Naive comps
+Q3,0.060287736926238865,rent,Naive comps
+Q4,0.06971428571428571,rent,Naive comps
+Q5 most expensive,0.08064884624171807,rent,Naive comps
+Q1 cheapest,0.041352524560201054,rent,Hedonic OLS
+Q2,0.0520904729266621,rent,Hedonic OLS
+Q3,0.0669408270504912,rent,Hedonic OLS
+Q4,0.06648389307745031,rent,Hedonic OLS
+Q5 most expensive,0.08019191226867718,rent,Hedonic OLS
+Q1 cheapest,0.038610920721955676,rent,LightGBM + text
+Q2,0.0568882796435915,rent,LightGBM + text
+Q3,0.06305688827964359,rent,LightGBM + text
+Q4,0.06671236006397076,rent,LightGBM + text
+Q5 most expensive,0.08179118117432031,rent,LightGBM + text

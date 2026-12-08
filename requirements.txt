@@ -1,0 +1,13 @@
+# The published results were produced with Google Colab's package versions (December 2026 runtime),
+# so a Colab run reproduces the manuscript. Colab already ships all of them except optuna, which the
+# notebook installs by itself. Other recent versions also run end to end; the last decimals may differ.
+numpy==2.4.6
+pandas==2.2.3
+scikit-learn==1.6.1
+scipy==1.16.3
+lightgbm==4.6.0
+optuna==5.1.0
+matplotlib==3.10.0
+pyarrow==23.0.1
+jinja2==3.1.6
+jupyter
