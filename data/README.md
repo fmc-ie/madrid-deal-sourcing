@@ -33,6 +33,13 @@ between **3 Sep 2025 and 10 Mar 2026**. One row = the first time a listing (ad) 
 * `scripts/build_dataset.py` reproduces this file from the private raw snapshots (restriction to Madrid city,
   anonymisation, cadastral join).
 
+## Integrity
+
+The notebook checks the file before using it: its SHA-256 must be
+`ff85c6962501f67e5e7ed72016d6bfa3196bae6deabdfd59efac19ac857ff697`, the exact file behind the published results.
+When the notebook runs outside a clone of this repository (for example in Colab), it downloads the file from this
+folder and applies the same check.
+
 ## Terms of use
 
 The dataset is a derived, anonymised sample redistributed **for academic, non-commercial use only** to make the
