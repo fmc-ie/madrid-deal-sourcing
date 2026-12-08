@@ -67,7 +67,7 @@ Screening turns a loss from random selection into a double-digit net return, and
 * The data file is verified by its SHA-256 (`ff85c6962501f67e…`).
 * Every headline number is exported to `outputs/results.json` and `outputs/results.md`, every figure to `outputs/figures/` and every table to `outputs/tables/`.
 * Library versions are printed by the first cell and stored in `results.json`.
-* The committed outputs were produced in 14.9 minutes on a laptop (2 CPU threads) with the library versions in `requirements.txt`; Colab's free runtime takes about 20 minutes.
+* The committed outputs were produced in 14.8 minutes on a laptop (2 CPU threads) with the library versions in `requirements.txt`; Colab's free runtime takes about 20 minutes.
 
 ## Repository structure
 

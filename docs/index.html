@@ -147,7 +147,7 @@ details.why summary{cursor:pointer;font-weight:700;padding:4px 0;color:var(--blu
 }
 </style></head>
 <body>
-<header><div class="hd"><h1>Madrid Deal Finder</h1><p>March 2026 · 342 new homes for sale a day, each valued by the model the moment it is listed</p></div>
+<header><div class="hd"><h1>Madrid Deal Finder</h1><p>342 new homes for sale a day in March 2026, each valued by the model the moment it is listed</p></div>
  <button id="tbtn" data-act="prefs" aria-haspopup="dialog" aria-expanded="false" aria-controls="prefs"><svg viewBox="0 0 24 24"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg>Targets</button></header>
 <nav class="modes">
  <button data-m="flip" class="on">Flip<small>renovate &amp; sell</small></button>
@@ -183,7 +183,7 @@ const I = {
   tool: '<svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9l-3.8 3.8z"/></svg>',
   key: '<svg viewBox="0 0 24 24"><circle cx="7.5" cy="15.5" r="4.5"/><path d="M10.7 12.3 21 2M17 6l3 3M14.5 8.5l2 2"/></svg>',
 };
-const kind = (d, what) => d.ty === "flat" ? cap(what) : cap(d.ty) + " · " + what;
+const kind = (d, what) => d.ty === "flat" ? cap(what) : cap(d.ty) + ", " + what;
 const facts = (d, c, price) => `<div class="facts"><span title="Size">${I.area}${Math.round(d.m2)} m²</span><span title="Bedrooms">${I.bed}${d.rooms} bed</span>`
   + (price ? `<span title="Asking price">${I.price}${eurk(d.price)}</span>` : "") + (c ? `<span class="c">${c}</span>` : "") + `</div>`;
 const mini = d => `<span class="mini"><span>${I.area}${Math.round(d.m2)} m²</span><span>${I.bed}${d.rooms}</span><span>${I.price}${eurk(d.price)}</span></span>`;
@@ -270,7 +270,7 @@ const fillOf = r => r.d.k === "review" ? "#d23c3c" : r.e.pass ? "#0c8f61" : "#9a
 function item(r) {
   const d = r.d, e = r.e;
   const right = d.k === "flip" ? `<span class="pill ${e.pass ? "ok" : ""}">${pct(e.roi)}</span><small>${eurk(e.profit)} profit</small>`
-    : d.k === "btl" ? `<span class="pill ${e.pass ? "ok" : ""}">${pc(e.y, 1)}</span><small>a year · ${eur(d.rent)}/mo</small>`
+    : d.k === "btl" ? `<span class="pill ${e.pass ? "ok" : ""}">${pc(e.y, 1)}</span><small>a year, ${eur(d.rent)}/mo</small>`
     : `<span class="pill bad">${eur(d.ppm2)}/m²</span><small>asking</small>`;
   return `<li class="deal" data-i="${r.i}"><div><b>${d.t}</b><small>${d.d}</small>${mini(d)}</div><div class="r">${right}</div></li>`;
 }
