@@ -13,13 +13,13 @@ To re-run everything, open it in Colab [![Open In Colab](https://colab.research.
 
 ## The problem
 
-About 342 homes are listed for sale in the city of Madrid every day. A small investor, whether a *flipper* who buys, renovates and resells or a *buy-to-let* landlord, can visit only a handful a week, and good deals disappear in days. This project builds the engine that tells the investor which new listings deserve a phone call. As each listing appears, a gradient-boosted automated valuation model (AVM) estimates what the home is worth, what it would be worth renovated and what it would rent for, using only information available at that moment. The engine then turns those estimates into net returns after all Spanish transaction costs (6 % transfer tax, notary, renovation, holding and selling costs), with a calibrated downside. The evaluation is a strict walk-forward test on 81,000 real listings published between September 2025 and March 2026.
+About 342 homes are listed for sale in the city of Madrid every day. A small investor, whether a *flipper* who buys, renovates and resells or a *buy-to-let* landlord, can visit only a handful a week, and good deals disappear in days. This project builds the engine that tells the investor which new listings deserve a phone call. As each listing appears, a gradient-boosted automated valuation model (AVM) estimates what the home is worth, what it would be worth renovated and what it would rent for, using only information available at that moment. The engine then turns those estimates into net returns after all Spanish transaction costs (6% transfer tax, notary, renovation, holding and selling costs), with a calibrated downside. The evaluation is a strict walk-forward test on 81,000 real listings published between September 2025 and March 2026.
 
 ## Results (out-of-time test months, December 2025 to March 2026)
 
 ### 1. Valuation accuracy
 
-Each model is re-trained every month on the past only. Lower MdAPE is better; PPE10 is the share of homes valued within ±10 %.
+Each model is re-trained every month on the past only. Lower MdAPE is better; PPE10 is the share of homes valued within ±10%.
 
 | Model | Sale MdAPE | Sale PPE10 | Rent MdAPE | Rent PPE10 |
 |---|---|---|---|---|
@@ -31,7 +31,7 @@ Each model is re-trained every month on the past only. Lower MdAPE is better; PP
 
 * The final model beats every benchmark, with Diebold–Mariano statistics between -4.4 and -48.1 for sale (all p < 0.001), and it beats naive comparables and OLS in every month.
 * Asking prices rose 5.5% in six months (hedonic index). Deflating the target and forecasting the index with a random walk with drift removes the systematic under-valuation of new listings: the median bias moves from -1.9% to +0.2%.
-* Conformal 80 % prediction intervals cover 79.5% of sale prices and 79.8% of rents out of time (pooled Kupiec p = 0.10 and 0.42; per-month tests in the notebook).
+* Conformal 80% prediction intervals cover 79.5% of sale prices and 79.8% of rents out of time (pooled Kupiec p = 0.10 and 0.42; per-month tests in the notebook).
 
 ### 2. Realised market behaviour
 
@@ -67,7 +67,7 @@ Screening turns a loss from random selection into a double-digit net return, and
 * The data file is verified by its SHA-256 (`ff85c6962501f67e…`).
 * Every headline number is exported to `outputs/results.json` and `outputs/results.md`, every figure to `outputs/figures/` and every table to `outputs/tables/`.
 * Library versions are printed by the first cell and stored in `results.json`.
-* The committed outputs were produced in 14.8 minutes on a laptop (2 CPU threads) with the library versions in `requirements.txt`; Colab's free runtime takes about 20 minutes.
+* The committed outputs were produced in 14.8 minutes on a laptop (10 CPU threads) with the library versions in `requirements.txt`; Colab's free runtime takes about 20 minutes.
 
 ## Repository structure
 
