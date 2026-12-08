@@ -34,7 +34,7 @@ About 342 homes are listed for sale in the city of Madrid **every day**. A small
 **2. Realised market behaviour.** Homes that the model flags as expensive later **cut** their asking price, and homes it flags as cheap do not:
 
 * For rentals, the information coefficient of the mispricing signal against the later price revision is -0.214 for LightGBM, against -0.152 for OLS and -0.068 for naive comparables.
-* For sales, all three signals are similarly informative (IC ≈ -0.14).
+* For sales, all three signals are similarly informative (IC between -0.14 and -0.15).
 * A rent model applied to homes advertised for both sale and rent predicts the rent actually asked with an MdAPE of 12.3% (n = 147).
 
 **3. Walk-forward deal-sourcing backtest.** Top 20 deals per month, after all costs, marked to market by independent appraisals estimated only on later listings:
